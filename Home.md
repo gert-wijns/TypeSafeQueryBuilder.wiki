@@ -1,1 +1,8 @@
-Welcome to the TypeSafeQueryBuilder wiki!
+Index
+
+* Getting started
+* Restricting the search results
+* Selecting the relevant data
+* Joining entities
+* Grouping data
+* Sorting data
