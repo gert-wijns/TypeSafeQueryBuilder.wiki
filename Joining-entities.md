@@ -1,6 +1,6 @@
 <u>Joining entities</u>
 
-To join entities, use the <i>join(...)</i> methods available on the <i>TypeSafeQuery</i>.
+To join entities, use the <i>`join(...)`</i> methods available on the <i>TypeSafeQuery</i>.
 
 ```java
 TypeSafeRootQuery query = createQuery();
@@ -29,7 +29,7 @@ hqlQuery.getHql() would yield =>
 
 To add a restriction directly on the join, hql allows the use of the <i>with</i> clause.
 A <i>with</i> clause can be added by getting the join data from the query with the proxy
-and calling the <i>with(...)</i> methods on it.
+and calling the <i>`with(...)`</i> methods on it.
 
 ```java
 Person parent = query.from(Person.class);
