@@ -1,5 +1,4 @@
-* Getting started (obtaining a query)
-test
+* Getting started
 * Restricting the search results
 * Selecting the relevant data
 * Joining entities
