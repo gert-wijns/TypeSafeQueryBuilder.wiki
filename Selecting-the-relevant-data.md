@@ -1,6 +1,6 @@
 <u>Selecting specific data into dtos</u>
 
-To select the queried results into dtos, first call the <i>select(Class<?> dtoClass)</i> on the <i>TypeSafeRootQuery</i>. Doing this will provide a proxy instance of the dtoClass. This proxy will capture the invoked setters and bind the set data to the alias of the setter. When the query is executed, use an <i>AliasToBeanResultTransformer</i> (part of hibernate) to automatically convert the tuples into dto instances.
+To select the queried results into dtos, first call the <i>`select(Class<?> dtoClass)`</i> on the <i>TypeSafeRootQuery</i>. Doing this will provide a proxy instance of the dtoClass. This proxy will capture the invoked setters and bind the set data to the alias of the setter. When the query is executed, use an <i>AliasToBeanResultTransformer</i> (part of hibernate) to automatically convert the tuples into dto instances.
 
 The set values can be entity properties, [subquery](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying) values or function values.
 
@@ -15,7 +15,7 @@ hqlQuery.getHql() would yield =>
 ```
 <u>Selecting values without using dtos</u>
 
-When simply querying single values, it would be inconvenient to have to make use of the dto class selection method. For this case, and when it is not desired to select into a dto, it is possible to call <i>selectValue(Object obj)</i> on the TypeSafeRootQuery. This method may be called as many times as desired and will generate a select statement without aliases.
+When simply querying single values, it would be inconvenient to have to make use of the dto class selection method. For this case, and when it is not desired to select into a dto, it is possible to call <i>`selectValue(Object obj)`</i> on the TypeSafeRootQuery. This method may be called as many times as desired and will generate a select statement without aliases.
 
 ```java
 Person person = query.from(Person.class);
