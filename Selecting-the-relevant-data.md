@@ -26,4 +26,4 @@ hqlQuery.getHql() would yield =>
 "select hobj1.name, hobj1.married from Person hobj1"
 ```
 
-
+[Next: Grouping data](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Grouping-data)
