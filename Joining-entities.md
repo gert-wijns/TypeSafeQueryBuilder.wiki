@@ -26,7 +26,7 @@ hqlQuery.getHql() would yield =>
 <u>Adding a with restriction to the join</u>
 
 To add a restriction directly on the join, hql allows the use of the <i>with</i> clause.
-A <i>with</i> clause can be added by getting the join data from the query with the proxy
+A <i>with</i> clause can be added by getting the join data from the query with the joined entity
 and calling the <i>`with(...)`</i> methods on it.
 
 ```java
