@@ -1,1 +1,64 @@
-Filtering entities
+<u>Adding restrictions</u>
+
+To add restrictions to a query, call the <i>where(...)</i> methods available on the <i>TypeSafeQuery</i>.
+
+```java
+Person person = query.from(Person.class);
+
+query.where(person.getAge()).gt(50);      // where(int) returns an instance which can restrict numbers
+query.where(person.isMarried()).isTrue(); // where(boolean) returns an instance which can restrict booleans
+// different types are also available, each type has type specific restrictions available
+
+hqlQuery.getHql() would yield => 
+" from Person hobj1 where person.age > ? and person.married = ?"
+with params [50, Boolean.TRUE]
+```
+
+Adding restrictions where both ends are values of entities is just as simple.
+
+```java
+Person parent = query.from(Person.class);
+
+Relation childRelation = query.join(parent.getChildRelations());
+Person child = query.join(childRelation.getChild());
+
+query.where(child.getName()).eq(parent.getName());
+
+hqlQuery.getHql() would yield => 
+"from Person hobj1 join hobj1.childRelations hobj2 join hobj2.child hobj3 where hobj3.name = hobj1.name"
+```
+
+<u>Restriction chaining</u>
+
+It is possible to chain restrictions. All restrictions implement the <i>RestrictionChainable</i> interface. <br/>This interface provides all the possible chaining operations.
+```java
+Person person = query.from(Person.class);
+
+query.where(person.getAge()).lt(20).
+        and(person.getName()).startsWith("Alex"); // chaining and
+
+hqlQuery.getHql() would yield => 
+"from Person hobj1 where hobj1.age < ? and hobj1.name like ?"
+with params [20, "Alex%"]
+```
+
+<u>Restriction grouping</u>
+
+Most of the time, when a query contains <i>or</i> restrictions, they need to be grouped in order to get the correct result. Restriction grouping can be achieved by creating a group using <i>RestrictionsGroup.group(query)</i>. This creates a grouped restriction, and can be added to the retriction chaining. Restriction chaining is available on the group.
+```java
+Person person = query.from(Person.class);
+query.where(person.isMarried()).isTrue().
+        and(RestrictionsGroup.group(query).
+            and(person.getName()).startsWith("Jef").
+             or(person.getName()).startsWith("John"));
+
+hqlQuery.getHql() would yield => 
+"from Person hobj1 where hobj1.married = ? and (hobj1.name like ? or hobj1.name like ?)"
+with params [Boolean.TRUE, "Jef%", "John%"]
+```
+
+<u>Restrictions with subqueries</u>
+
+Restrictions can also be created with the results of subqueries. In fact, anything which implements the <i>TypeSafeValue<lt;T&gt;</i> can be used as a restriction value. How to create a suquery is covered [here](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying). Because subquerying is almost the same as regular querying, the next topic will not be about subquerying. 
+
+[Next: Selecting specific values](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-the-relevant-data)
