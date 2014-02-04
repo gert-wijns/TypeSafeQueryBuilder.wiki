@@ -42,6 +42,7 @@ childJoin.with(child.getName()).eq("Bob");
 
 hqlQuery.getHql() would yield => 
 "from Person hobj1 join hobj1.childRelations hobj2 join hobj2.child hobj3 with hobj3.name = ?"
+with params ["Bob"]
 ```
 
 The restrictions which can be applied on the joins is (almost) identical to the restrictions which can be applied on a query. To learn more about adding restrictions, read the next topic.
