@@ -3,7 +3,6 @@
 To join entities, use the <i>`join(...)`</i> methods available on the <i>TypeSafeQuery</i>.
 
 ```java
-TypeSafeRootQuery query = createQuery();
 Person parent = query.from(Person.class);
 
 Relation childRelation = query.join(parent.getChildRelations()); // obtains a proxy of a collection element
@@ -16,7 +15,6 @@ hqlQuery.getHql() would yield =>
 
 The default join type is a normal <i>inner join</i>. Other join types are are possible by adding the join type to the join call.
 ```java
-TypeSafeRootQuery query = createQuery();
 Person parent = query.from(Person.class);
 
 Relation childRelation = query.join(parent.getChildRelations(), JoinType.Leftfetch);
