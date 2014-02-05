@@ -13,5 +13,7 @@ Main topics
 * [Sorting data](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Sorting-data)
 
 Additional topics
-* [Subqueries](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying)
 * [Functions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Functions)
+* [Joining: with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) (advanced)
+* [Restrictions (technical)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restrictions:-method-names) (advanced)
+* [Subqueries](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying)
