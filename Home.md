@@ -15,5 +15,6 @@ Main topics
 Additional topics
 * [Functions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Functions)
 * [Joining: with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) (advanced)
+* [Joining: <i>JoinType.None</i>](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining:-JoinType.None) (advanced)
 * [Restrictions (technical)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restrictions:-method-names) (advanced)
 * [Subqueries](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying)
