@@ -29,5 +29,5 @@ So why don't we just forget about the join and create the where as follows?
 ```java
 query.where(relation.getParent().getId()).eq(1L);
 ```
-This is not possible because the proxies created by the <i>TypeSafeQueryBuilder</i> don't allow method chaining. This was implemented this way to offer better validations.
+This is not possible because the proxies created by the <i>TypeSafeQueryBuilder</i> don't allow method chaining and it was implemented this way to offer better validations.
 
