@@ -22,28 +22,10 @@ Relation childRelation = query.join(parent.getChildRelations(), JoinType.Leftfet
 hqlQuery.getHql() would yield => 
 "from Person hobj1 left join fetch hobj1.childRelations hobj2"
 ```
+Most of the JoinTypes are self explanatory. The <i>JoinType.None</i> is special though. See [Joining: <i>JoinType.None</i>](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) to learn more about its use. You can create queries without using this JoinType, so this information is optional.
 
 <u>Adding a with restriction to the join</u>
 
-To add a restriction directly on the join, hql allows the use of the <i>with</i> clause.
-A <i>with</i> clause can be added by getting the join data from the query with the joined entity
-and calling the <i>`with(...)`</i> methods on it.
-
-```java
-Person parent = query.from(Person.class);
-
-Relation childRelation = query.join(parent.getChildRelations());
-Person child = query.join(childRelation.getChild());
-
-TypeSafeQueryJoin<Person> childJoin = query.getJoin(child);
-childJoin.with(child.getName()).eq("Bob");
-
-hqlQuery.getHql() would yield => 
-"from Person hobj1 join hobj1.childRelations hobj2 join hobj2.child hobj3 with hobj3.name = ?"
-with params ["Bob"]
-```
-
-The restrictions which can be applied on the joins is (almost) identical to the restrictions which can be applied on a query. To learn more about adding restrictions, read the next topic.
+Hql allows specifying filters directly on the join through the use of the <i>with</i> clause. It is useful because it can generate better queries in some cases. See [Joining: with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) to learn more about how to use this in the <i>TypeSafeQueryBuilder</i>. It is possible to create queries without making use of the with restrictions, so this information is optional.
 
 [Next: How to filter entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Filtering-entities)
-
