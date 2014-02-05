@@ -1,4 +1,4 @@
-To completely understand the examples on this page, make sure to read [Joining entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-entities) and [Restricting the search results](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restricting-the-search-results) first.
+To completely understand the examples on this page, make sure to read [Joining: with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) and [Restrictions (technical)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restrictions:-method-names) first. The examples can be understood if you only care about the general flow though.
 
 <u>Subquery</u>
 
