@@ -18,4 +18,4 @@ Additional topics
 * [Joining: <i>JoinType.None</i>](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining:-JoinType.None) (advanced)
 * [Restrictions (technical)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restrictions:-method-names) (advanced)
 * [Subqueries](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying)
-* [What if I really really need custom hql?]https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Custom-HQL)
+* [What if I really really need custom hql?](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Custom-HQL)
