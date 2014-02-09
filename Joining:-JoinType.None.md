@@ -4,24 +4,14 @@
 Let's first look at the difference if a regular join or this jointype is used:
 ```java
 Relation relation = query.from(Relation.class);
-Person parent = query.join(relation.getParent());
+a) Person parent = query.join(relation.getParent());
+b) Person parent = query.join(relation.getParent(), JoinType.None);
 
 query.where(parent.getId()).eq(1L);
 
 hqlQuery.getHql() would yield => 
-from Relation hobj1 join hobj1.parent hobj2 where hobj2.id = ?
-With params [1]
-```
-In comparison, using the <i>JoinType.None</i>:
-```java
-Relation relation = query.from(Relation.class);
-Person parent = query.join(relation.getParent(), JoinType.None);
-
-query.where(parent.getId()).eq(1L);
-
-hqlQuery.getHql() would yield => 
-from Relation hobj1 where hobj1.parent.id = ?
-With params [1]
+a) from Relation hobj1 join hobj1.parent hobj2 where hobj2.id = ? --- with params [1]
+b) from Relation hobj1 where hobj1.parent.id = ? --- with params [1]
 ```
 Hibernate has the <i>ParentId</i> available on the Relation table, so the join is not required in order to select the relations of a certain parent. 
 
