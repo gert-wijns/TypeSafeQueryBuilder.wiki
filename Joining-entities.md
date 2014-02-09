@@ -22,7 +22,7 @@ Relation childRelation = query.join(parent.getChildRelations(), JoinType.Leftfet
 hqlQuery.getHql() would yield => 
 "from Person hobj1 left join fetch hobj1.childRelations hobj2"
 ```
-Most of the JoinTypes are self explanatory. The <i>JoinType.None</i> is special though. See [Joining: <i>JoinType.None</i>](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) to learn more about its use. You can create queries without using this JoinType, so this information is optional.
+Most of the JoinTypes are self explanatory. The <i>JoinType.None</i> is special though. See [Joining: <i>JoinType.None</i>](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining:-JoinType.None) to learn more about its use. You can create queries without using this JoinType, so this information is optional.
 
 <u>Adding a with restriction to the join</u>
 
