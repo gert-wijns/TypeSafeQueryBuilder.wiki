@@ -47,7 +47,7 @@ with params [20, "Alex%"]
 Most of the time, when a query contains <i>or</i> restrictions, they need to be grouped in order to get the correct result. Restriction grouping can be achieved by creating a group using <i>RestrictionsGroup.group(query)</i>. This creates a grouped restriction, and can be added to the retriction chaining. Restriction chaining is available on the group.
 ```java
 Person person = query.from(Person.class);
-query.where(person.isMarried()).isTrue().
+query.where(person.isMarried()).
         and(RestrictionsGroup.group(query).
             and(person.getName()).startsWith("Jef").
              or(person.getName()).startsWith("John"));
