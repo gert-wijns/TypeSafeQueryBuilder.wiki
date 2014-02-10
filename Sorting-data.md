@@ -11,3 +11,5 @@ query.orderBy().desc(person.getName()).
 hqlQuery.getHql() would yield => 
 "select hobj1.name, hobj1.age from Person hobj1 order by hobj1.name desc, hobj1.age"
 ```
+
+This concludes the basic introduction, check out the additional topics on the [homepage](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki) for more information.
