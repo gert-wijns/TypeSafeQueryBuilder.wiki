@@ -49,8 +49,8 @@ Most of the time, when a query contains <i>or</i> restrictions, they need to be 
 Person person = query.from(Person.class);
 query.where(person.isMarried()).
         and(RestrictionsGroup.group(query).
-            and(person.getName()).startsWith("Jef").
-             or(person.getName()).startsWith("John"));
+            where(person.getName()).startsWith("Jef").
+               or(person.getName()).startsWith("John"));
 
 hqlQuery.getHql() would yield => 
 "from Person hobj1 where hobj1.married = ? and (hobj1.name like ? or hobj1.name like ?)"
