@@ -15,7 +15,7 @@ yields => "select max(hobj1.age) as personAge from Person hobj1"
 2) dto.setThePersonsName(query.function().coalesce(person.getName()).or("Bert").select());
 yields => "select coalesce(hobj1.name,?) as thePersonsName from Person hobj1" with params ["Bert"]
 
-3) query.wheret(query.function().upper(person.getName())).eq("TOM");
+3) query.whereString(query.function().upper(person.getName())).eq("TOM");
 yields => "from Person hobj1 where upper(hobj1.name) = ?" with params ["TOM"]
 ```
 
