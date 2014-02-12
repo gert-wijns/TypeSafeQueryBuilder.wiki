@@ -35,8 +35,10 @@ not available in hibernate. It is a jointype which will be resolved when the que
 
 ```java
 Relation relation = query.from(Relation.class);
+
 a) query.where(relation.getParent().getName()).startsWith("Sam"); // implicit join on parent
 yields => "from Relation hobj1 join hobj1.parent hobj2 where hobj2.name like ?" with params ["Sam%"]
+
 b) query.where(relation.getParent().getId()).eq(1L); // implicit join, but only the identifier is used
 yields => "from Relation hobj1 where hobj1.parent.id = ?" with params [1]
 ```
