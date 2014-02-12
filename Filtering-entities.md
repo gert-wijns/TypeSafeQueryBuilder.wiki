@@ -6,7 +6,7 @@ To add restrictions to a query, call the <i>where(...)</i> methods available on 
 Person person = query.from(Person.class);
 
 query.where(person.getAge()).gt(50);      // where(int) returns an instance which can restrict numbers
-query.where(person.isMarried()).isTrue(); // where(boolean) returns an instance which can restrict booleans
+query.where(person.isMarried()); // where(boolean) returns an instance which can restrict booleans
 // different types are also available, each type has type specific restrictions available
 
 hqlQuery.getHql() would yield => 
