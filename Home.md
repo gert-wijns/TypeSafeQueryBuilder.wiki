@@ -15,6 +15,5 @@ Main topics
 Additional topics
 * [Functions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Functions)
 * [Joining: with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) (advanced)
-* [Joining: <i>JoinType.None</i>](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining:-JoinType.None) (advanced)
 * [Subqueries](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying)
 * [What if I really really need custom hql?](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Custom-HQL)
