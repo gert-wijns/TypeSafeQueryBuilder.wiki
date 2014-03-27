@@ -30,7 +30,7 @@ with params ["FavColorKey"]
 
 Instead of selecting the subquery value, it can also be used in restrictions:
 ```java
-query.wheret(favoriteColorSQ).eq("Blue");
+query.whereString(favoriteColorSQ).eq("Blue");
 
 hqlQuery.getHql() would yield => 
 "from Person hobj1 where (
