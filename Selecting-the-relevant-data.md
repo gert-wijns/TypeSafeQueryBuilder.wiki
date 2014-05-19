@@ -1,6 +1,7 @@
 <u>Selecting specific data into dtos</u>
 
-To select the queried results into dtos, first call the <i>`select(Class<?> dtoClass)`</i> on the <i>TypeSafeRootQuery</i>. Doing this will provide a proxy instance of the dtoClass. This proxy will capture the invoked setters and bind the set data to the alias of the setter. When the query is executed, use an <i>AliasToBeanResultTransformer</i> (part of hibernate) to automatically convert the tuples into dto instances.
+To select the queried results into dtos, first call the <i>`select(Class<?> dtoClass)`</i> on the <i>TypeSafeRootQuery</i>. Doing this will provide a proxy instance of the dtoClass. This proxy will capture the invoked setters and bind the set data to the alias of the setter. When the query is executed, use the <i>ResultTransformer</i> available on the <i>HqlQuery</i> obtained by calling
+<i>`query.toHqlQuery()`</i> to automatically convert the tuples into instances.
 
 The set values can be entity properties, [subquery](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying) values or [function](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Functions) values.
 
