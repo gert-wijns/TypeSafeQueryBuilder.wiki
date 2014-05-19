@@ -12,4 +12,23 @@ hqlQuery.getHql() would yield =>
 "select hobj1.name, hobj1.age from Person hobj1 order by hobj1.name desc, hobj1.age"
 ```
 
+It is also possible to order by a projection alias. This can be useful when there is no
+prefixed ordering and utilizing paging when querying. Since the mapping of which data
+is selected into which field of the result type is already done, it is easy to simply
+set the aliases to order by.
+
+```java
+Person person = query.from(Person.class);
+
+PersonDto dto = query.select(PersonDto.class);
+dto.setThePersonsName(person.getName()); // binds the name to the 'thePersonName' property
+
+query.orderBy().by(new OrderByProjection(query, "thePersonsName", true)); // sort by result field
+
+hqlQuery.getHql() would yield => 
+"select hobj1.name as thePersonsName from Person hobj1 order by hobj1.name desc"
+```
+This feature is mainly useful when there is dynamic sorting and the outside code,
+which should not have knowledge about how the query is constructed, needs to define the sorting.
+
 This concludes the basic introduction, check out the additional topics on the [homepage](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki) for more information.
