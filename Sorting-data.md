@@ -31,4 +31,22 @@ hqlQuery.getHql() would yield =>
 This feature is mainly useful when there is dynamic sorting and the outside code,
 which should not have knowledge about how the query is constructed, needs to define the sorting.
 
+In addition to this programmatic approach to add a projection alias to order by
+it is also possible to use the getter of the dto. This way it is possible to think of
+the sorting separate from the selecting process. So when the data selected into the dto
+changes, the sorting won't have to be adjusted too. 
+
+```java
+Person person = query.from(Person.class);
+        
+PersonDto dto = query.select(PersonDto.class);
+dto.setThePersonsName(person.getName());
+
+query.orderBy().desc(dto.getThePersonsName());
+
+hqlQuery.getHql() would yield => 
+"select hobj1.name as thePersonsName from Person hobj1 order by hobj1.name desc"
+```
+
+
 This concludes the basic introduction, check out the additional topics on the [homepage](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki) for more information.
