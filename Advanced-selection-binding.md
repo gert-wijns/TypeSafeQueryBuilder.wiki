@@ -24,10 +24,11 @@ This works because a subquery is a <i>TypeSafeValue<i>, and the <i>select()<i> m
 The geographic coordinate has an @Embeddable annotation, this means hibernate will add its properties directly to the table in which it is embedded. Using the getters in a chain will work as expected though. TSQB knows no extra join is needed because it asks hibernate if a type is a composite type.<br><br>
 The nested dto may group some fields and calling the getter of the dto will return a proxy and it can be used like any other selection dto.
 
-##### <u>Select the upper case name into the dto, this upper will be found in the constructed hql query:</u><br>
+##### <u>Select the upper case name into the dto</u><br>
 `dto.setName(query.function().upper(town.getName()).select())`<br><br>
 Some standard functions are available in the TSQB through <i>`query.function()`<i>, a function will return a TypeSafeValue and calling select() on this will return a dummy object of the wrapped type
-while registering the value into the query which is then used when <i>`setName(...)`</i> is invoked.
+while registering the value into the query which is then used when <i>`setName(...)`</i> is invoked.<br><br>
+The upper(...) will be found in the constructed hql query as it is a dialect function, applied in the query string.
 
 ##### <u>select a value of a different type using a converter to convert the selected value</u><br>
 `dto.setLastUfoSpottingDate(query.select(Date.class, dateProp, new StringToDateTransformer(DateFormat.getDateInstance()))`<br><br>
