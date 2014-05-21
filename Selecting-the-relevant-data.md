@@ -26,5 +26,6 @@ query.selectValue(person.isMarried());
 hqlQuery.getHql() would yield => 
 "select hobj1.name, hobj1.married from Person hobj1"
 ```
+More advanced information about selecting can be found at [Advanced selection binding](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Advanced-selection-binding).
 
 [Next: Grouping data](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Grouping-data)
