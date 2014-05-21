@@ -26,7 +26,7 @@ The nested dto may group some fields and calling the getter of the dto will retu
 
 ##### <u>Select the upper case name into the dto</u><br>
 `dto.setName(query.function().upper(town.getName()).select())`<br><br>
-Some standard functions are available in the TSQB through <i>`query.function()`<i>, a function will return a TypeSafeValue and calling select() on this will return a dummy object of the wrapped type
+Some standard functions are available in the TSQB through <i>`query.function()`</i>, a function will return a TypeSafeValue and calling select() on this will return a dummy object of the wrapped type
 while registering the value into the query which is then used when <i>`setName(...)`</i> is invoked.<br><br>
 The upper(...) will be found in the constructed hql query as it is a dialect function, applied in the query string.
 
