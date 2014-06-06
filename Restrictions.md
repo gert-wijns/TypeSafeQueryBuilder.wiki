@@ -70,7 +70,10 @@ query.where(rb.or(
     rb.where(person.getAge()).gt(20).and(person.getName()).startsWith("Emily")));
 
 hqlQuery.getHql() would yield => 
-"from Person hobj1 where hobj1.name like ? and ((hobj1.age < ? and hobj1.name like ?) or (hobj1.age > ? and hobj1.name like ?))" with params ["Jef%", 10, "John%", 20, "Emily%"]
+"from Person hobj1 
+where hobj1.name like ? 
+  and ((hobj1.age < ? and hobj1.name like ?) or (hobj1.age > ? and hobj1.name like ?))" 
+with params ["Jef%", 10, "John%", 20, "Emily%"]
 ```
 
 <u>Restrictions with subqueries</u>
