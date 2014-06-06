@@ -7,7 +7,7 @@ These are the topics available on this wiki:
 Main topics
 * [Getting started](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Getting-started)
 * [Joining entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-entities)
-* [Filtering](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Filtering-entities)
+* [Restrictions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restrictions)
 * [Selecting](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-the-relevant-data)
 * [Grouping](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Grouping-data)
 * [Sorting](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Sorting-data)
