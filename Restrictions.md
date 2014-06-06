@@ -40,8 +40,7 @@ query.where(person.getAge()).lt(20).
 yields => "from Person hobj1 where hobj1.age < ? and hobj1.name like ?"
 with params [20, "Alex%"]
 ```
-
-More advanced chaining, for example when checking if a date is within a range can be simplified by using the continued ongoing restriction chaining. The example below should exaplain how it works.
+When multiple checks need to be made on the same value, it is possible to chain without having to repeat the original value. A typical case where the same value is checked is a range check. The example below should exaplain how it works.
 ```java
 Building building = query.from(Building.class);
 
