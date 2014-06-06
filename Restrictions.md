@@ -59,6 +59,20 @@ hqlQuery.getHql() would yield =>
 with params [Boolean.TRUE, "Jef%", "John%"]
 ```
 
+Restriction chaining and restriction grouping can be used combined to create more readable code.
+```java
+RestrictionsGroupFactory rb = query.factories().getRestrictionsGroupFactory();
+Person person = query.from(Person.class);
+
+query.where(person.getName()).startsWith("Jef");
+query.where(rb.or(
+    rb.where(person.getAge()).lt(10).and(person.getName()).startsWith("John"),
+    rb.where(person.getAge()).gt(20).and(person.getName()).startsWith("Emily")));
+
+hqlQuery.getHql() would yield => 
+"from Person hobj1 where hobj1.name like ? and ((hobj1.age < ? and hobj1.name like ?) or (hobj1.age > ? and hobj1.name like ?))" with params ["Jef%", 10, "John%", 20, "Emily%"]
+```
+
 <u>Restrictions with subqueries</u>
 
 Restrictions can also be created with the results of subqueries. In fact, anything which implements the <i>TypeSafeValue<lt;T&gt;</i> can be used as a restriction value. How to create a suquery is covered [here](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Subquerying). Because subquerying is almost the same as regular querying, the next topic will not be about subquerying. 
