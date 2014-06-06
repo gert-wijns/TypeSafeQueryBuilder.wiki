@@ -37,9 +37,19 @@ Person person = query.from(Person.class);
 query.where(person.getAge()).lt(20).
         and(person.getName()).startsWith("Alex"); // chaining and
 
-hqlQuery.getHql() would yield => 
-"from Person hobj1 where hobj1.age < ? and hobj1.name like ?"
+yields => "from Person hobj1 where hobj1.age < ? and hobj1.name like ?"
 with params [20, "Alex%"]
+```
+
+More advanced chaining, for example when checking if a date is within a range can be simplified by using the continued ongoing restriction chaining. The example below should exaplain how it works.
+```java
+Building building = query.from(Building.class);
+
+// construction date will be used for the 'after' and the 'before' date check.
+query.where(building.getConstructionDate()).after(date1).before(date2);
+
+yields => "from Building hobj1 where hobj1.constructionDate > ? and hobj1.constructionDate < ?"
+with params [date1, date2]
 ```
 
 <u>Restriction grouping</u>
@@ -54,8 +64,7 @@ nameOrs.where(person.getName()).startsWith("Jef").
 
 query.where(person.isMarried()).and(nameOrs);
 
-hqlQuery.getHql() would yield => 
-"from Person hobj1 where hobj1.married = ? and (hobj1.name like ? or hobj1.name like ?)"
+yields => "from Person hobj1 where hobj1.married = ? and (hobj1.name like ? or hobj1.name like ?)"
 with params [Boolean.TRUE, "Jef%", "John%"]
 ```
 
@@ -69,8 +78,7 @@ query.where(rb.or(
     rb.where(person.getAge()).lt(10).and(person.getName()).startsWith("John"),
     rb.where(person.getAge()).gt(20).and(person.getName()).startsWith("Emily")));
 
-hqlQuery.getHql() would yield => 
-"from Person hobj1 
+yields => "from Person hobj1 
 where hobj1.name like ? 
   and ((hobj1.age < ? and hobj1.name like ?) or (hobj1.age > ? and hobj1.name like ?))" 
 with params ["Jef%", 10, "John%", 20, "Emily%"]
