@@ -47,4 +47,4 @@ yields => "from Relation hobj1 where hobj1.parent.id = ?" with params [1]
 
 Hql allows specifying filters directly on the join through the use of the <i>with</i> clause. It is useful because it can generate better queries in some cases. See [Joining: with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Joining-With) to learn more about how to use this in the <i>TypeSafeQueryBuilder</i>. It is possible to create queries without making use of the with restrictions, so this information is optional.
 
-[Next: How to filter entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Filtering-entities)
+[Next: How to add restrictions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restrictions)
