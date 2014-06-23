@@ -1,4 +1,4 @@
-Sorting values can be done by using the <i>`ordreBy()`</i> method and subsequently calling the <i>`desc(...)`</i> or <i>`asc(...)`</i> methods. These methods can be chained.
+Sorting values can be done by using the <i>`orderBy()`</i> method and subsequently calling the <i>`desc(...)`</i> or <i>`asc(...)`</i> methods. These methods can be chained.
 
 ```java
 Person person = query.from(Person.class);
