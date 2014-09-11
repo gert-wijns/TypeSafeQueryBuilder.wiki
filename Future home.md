@@ -9,7 +9,7 @@ The rest of this page will be a basic tutorial to get started.
 To obtain a query, create a <i>TypeSafeQueryDao</i> with the hibernate sessionFactory and call the <i>`createQuery()`</i> method on it. 
 
 ```java
-TypeSafeQueryDao dao = new TypeSafeQueryDaoImpl(sessionFactory); // probably injected
+TypeSafeQueryDao dao = new TypeSafeQueryDaoImpl(sessionFactory);
 TypeSafeRootQuery query = dao.createQuery();
 ```
 
