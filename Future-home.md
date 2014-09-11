@@ -35,7 +35,7 @@ See also:
 ### Select clause
 There is a wide range of select options for various cases. This example will deal with selecting a subset of entity properties into a dto.
 
-To select data into a dto, create a dto proxy using the <i>`select(Class<?> dtoClass)`</i> method on the <i>query</i>. This will return a proxy of the dtoClass which will capture the invoked setters and bind the selected data. When the query result is processed, these bindings will be used to fill the result dtos.
+To select data into a dto, create a dto proxy using the <i>`select(Class<?> dtoClass)`</i> method on the <i>query</i>. This will return a proxy of the dtoClass to which data of the entity can be set using a setter of the dto proxy with a getter of the entity proxy.
 
 ```java
 PersonDto personDto = query.select(PersonDto.class); // proxy instance of dto class
