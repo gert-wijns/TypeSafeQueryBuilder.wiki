@@ -38,8 +38,10 @@ There is a wide range of select options for various cases. This example will dea
 To select data into a dto, create a dto proxy using the <i>`query.select(Class<?> dtoClass)`</i> method. This will return a proxy of the dtoClass to which data of the entity can be set using a setter of the dto proxy with a getter of the entity proxy. Note: calling the setter and getter will only bind the property to be selected into the dto. The value is only available after listing the query results.
 
 ```java
-PersonDto personDto = query.select(PersonDto.class); // proxy instance of dto class
-personDto.setPersonAge(person.getAge()); // select person age into the personAge property
+// select creates proxy instance of dto class
+PersonDto personDto = query.select(PersonDto.class); 
+// binds person age to the personAge property
+personDto.setPersonAge(person.getAge()); 
 
 => "select hobj1.age as personAge from Person hobj1"
 ```
@@ -73,10 +75,10 @@ Additionally, entities may also be joined implicitely by using the getter method
 It is only possible to obtain a proxy of a collection relation by using the <i>`join(...)`</i> methods.
 
 ```java
-Person parent = query.from(Person.class);
-
-Relation childRelation = query.join(parent.getChildRelations()); // obtains a proxy of a collection element
-Person child = childRelation.getChild(); // implicit join, obtains a proxy of a direct getter
+// join and obtain a proxy of a collection element
+Relation childRelation = query.join(parent.getChildRelations()); 
+// join implicitly, returns a proxy of the getter type
+Person child = childRelation.getChild(); 
 
 => "from Person hobj1 join hobj1.childRelations hobj2 join hobj2.child hobj3"
 ````
