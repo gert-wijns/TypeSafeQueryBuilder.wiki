@@ -1,0 +1,1 @@
+Selecting a value of a different type with a transformer
