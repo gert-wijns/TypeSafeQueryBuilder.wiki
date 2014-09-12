@@ -1,0 +1,1 @@
+Defining multiple from clauses in a single query
