@@ -4,7 +4,7 @@ This page provides an overview of the available functionality in the <i>`TypeSaf
 
 ##### From related
 - [Defining multiple from clauses in a single query](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Defining-multiple-from-clauses-in-a-single-query)
-- [Specifying a custom HQL alias](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Specifying-a-custom-HQL-alias])
+- [Specifying a custom HQL alias](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Specifying-a-custom-HQL-alias)
 
 ##### Select related
 - [Selecting hql function values](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-hql-function-values)
