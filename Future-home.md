@@ -27,8 +27,8 @@ Person person = query.from(Person.class); // would select people
 ```
 
 See also:
-- Defining multiple from clauses in a single query
-- Specifying a custom HQL alias
+- [Defining multiple from clauses in a single query](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Defining-multiple-from-clauses-in-a-single-query)
+- [Specifying a custom HQL alias](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Specifying-a-custom-HQL-alias)
 
 ### Select clause
 There is a wide range of select options for various cases. This example will deal with selecting a subset of entity properties into a dto.
@@ -44,14 +44,14 @@ personDto.setPersonAge(person.getAge());
 => "select hobj1.age as personAge from Person hobj1"
 ```
 See also:
-- Selecting hql function values
-- Selecting custom hql values
-- Selecting an object or object[] like with session.list()
-- Selecting a second set of data to merge into the result
-- Selecting a collection into the dto
-- Selecting a value of a different type with a transformer
-- Selecting values into embedded dtos
-- Selecting values from embedded entities
+- [Selecting hql function values](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-hql-function-values)
+- [Selecting custom hql values](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-custom-hql-values)
+- [Selecting an object or object[] like with session.list()](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-an-object-or-object%5B%5D-like-with-session.list%28%29)
+- [Selecting a second set of data to merge into the result](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-a-second-set-of-data-to-merge-into-the-result)
+- [Selecting a collection into the dto](Selecting a collection into the dto)
+- [Selecting a value of a different type with a transformer](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-a-value-of-a-different-type-with-a-transformer)
+- [Selecting values into embedded dtos](Selecting values into embedded dtos)
+- [Selecting values from embedded entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-values-from-embedded-entities)
 
 ### Where clause
 To specificy the where clause of a query, start by using the <i>`query.where(property)`</i> method. Depending on the property type, a list of relevant methods to build the restriction will be available. For example: using a Date as property, it is possible to check if the date is not before some other date while this check would not be available when using a Number property.
@@ -65,9 +65,9 @@ query.where(person.getAge()).gt(50)
 Adding more <i>`and`</i> restrictions and grouping <i>`or`</i> restrictions is covered in the functionality overview.
 
 See also:
-- Chaining restrictions
-- Creating restriction groups
-- Holding on to a restriction to query twice with altered restriction
+- [Chaining restrictions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Chaining-restrictions)
+- [Creating restriction groups](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Creating-restriction-groups)
+- [Holding on to a restriction to query twice with altered restriction](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Holding-on-to-a-restriction-to-query-twice-with-altered-restriction)
 
 ### Join clause
 Entities can be joined by using the <i>`query.join(...)`</i> methods.
@@ -83,9 +83,9 @@ Person child = childRelation.getChild();
 => "from Person hobj1 join hobj1.childRelations hobj2 join hobj2.child hobj3"
 ````
 See also:
-- Details about JoinType.Default (implicit joinType resolution)
-- Details about left joining
-- HQL joining with
+- [Details about JoinType.Default (implicit joinType resolution)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-JoinType.Default-%28implicit-joinType-resolution%29)
+- [Details about left joining](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-left-joining)
+- [HQL joining with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/HQL-joining-with)
 
 ### Order By clause
 Sorting values can be done by using the <i>`query.orderBy()`</i> method and subsequently calling the <i>`desc(...)`</i> or <i>`asc(...)`</i> methods. These methods can be chained to sort by multiple values.
@@ -97,7 +97,7 @@ query.orderBy().desc(person.getName()).
 => "from Person hobj1 order by hobj1.name desc, hobj1.age"
 ```
 See also:
-- Ordering by a selection result dto field (functional sorting)
+- [Ordering by a selection result dto field (functional sorting)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Ordering-by-a-selection-result-dto-field-%28functional-sorting%29)
 
 ### Group By clause
 Grouping values can be done by using the <i>`query.groupBy(...)`<i> method.
@@ -111,4 +111,4 @@ query.groupBy(person.getAge());
 ```
 
 See also:
-- Using the result of a group by to select
+- [Using the result of a group by to select](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Using-the-result-of-a-group-by-to-select)
