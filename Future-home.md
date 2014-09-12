@@ -44,13 +44,13 @@ personDto.setPersonAge(person.getAge());
 => "select hobj1.age as personAge from Person hobj1"
 ```
 See also:
-- [Selecting arbitrary TypeSafeValue](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-TypeSafeValues)
 - [Selecting an object or object[] like with session.list()](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-an-object-or-object%5B%5D-like-with-session.list%28%29)
 - [Selecting a second set of data to merge into the result](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-a-second-set-of-data-to-merge-into-the-result)
 - [Selecting a collection into the dto](Selecting a collection into the dto)
 - [Selecting a value of a different type with a transformer](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-a-value-of-a-different-type-with-a-transformer)
 - [Selecting values into embedded dtos](Selecting values into embedded dtos)
 - [Selecting values from embedded entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-values-from-embedded-entities)
+- [Selecting arbitrary TypeSafeValues](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-TypeSafeValues)
 
 ### Where clause
 To specificy the where clause of a query, start by using the <i>`query.where(property)`</i> method. Depending on the property type, a list of relevant methods to build the restriction will be available. For example: using a Date as property, it is possible to check if the date is not before some other date while this check would not be available when using a Number property.
