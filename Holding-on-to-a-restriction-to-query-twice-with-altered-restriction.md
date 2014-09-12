@@ -1,0 +1,1 @@
+Holding on to a restriction to query twice with altered restriction
