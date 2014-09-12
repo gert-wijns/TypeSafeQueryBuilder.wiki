@@ -1,14 +1,15 @@
 This page provides an overview of the available functionality in the <i>`TypeSafeQueryBuilder`</i>.
 
 ##### Miscellaneous
+- [Hql functions (avg/min/max/etc)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Hql-functions)
+- [TypeSafeValues](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/TypeSafeValues)
 
 ##### From related
 - [Defining multiple from clauses in a single query](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Defining-multiple-from-clauses-in-a-single-query)
 - [Specifying a custom HQL alias](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Specifying-a-custom-HQL-alias)
 
 ##### Select related
-- [Selecting hql function values](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-hql-function-values)
-- [Selecting custom hql values](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-custom-hql-values)
+- [Selecting arbitrary TypeSafeValue](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-TypeSafeValues)
 - [Selecting an object or object[] like with session.list()](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-an-object-or-object%5B%5D-like-with-session.list%28%29)
 - [Selecting a second set of data to merge into the result](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-a-second-set-of-data-to-merge-into-the-result)
 - [Selecting a collection into the dto](Selecting a collection into the dto)
