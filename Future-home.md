@@ -67,6 +67,7 @@ See also:
 - [Chaining restrictions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Chaining-restrictions)
 - [Creating restriction groups](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Creating-restriction-groups)
 - [Holding on to a restriction to query twice with altered restriction](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Holding-on-to-a-restriction-to-query-twice-with-altered-restriction)
+- [Using restriction predicates to reduce code clutter](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restriction-predicates)
 
 ### Join clause
 Entities can be joined by using the <i>`query.join(...)`</i> methods.
