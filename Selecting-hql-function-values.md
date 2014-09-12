@@ -1,0 +1,1 @@
+Selecting hql function values
