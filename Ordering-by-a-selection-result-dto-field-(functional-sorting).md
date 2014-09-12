@@ -1,0 +1,1 @@
+Ordering by a selection result dto field (functional sorting)
