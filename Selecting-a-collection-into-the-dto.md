@@ -1,0 +1,1 @@
+Selecting a collection into the dto
