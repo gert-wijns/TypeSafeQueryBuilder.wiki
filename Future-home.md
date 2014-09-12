@@ -1,6 +1,4 @@
-The goal of this library is to make it possible for you to write queries without error-prone and hard to refactor string concatenations.
-
-To achieve this goal, the <i>TypeSafeQueryBuilder</i> makes use of proxies. You simply use the methods on these proxies together with the query object to build a query. Doing this, you can make use of the standard content assist available in all good development tools. Besides having content assist, the compiler will also complain when non-compiling code is written, or when code was refactored and the query wasn't. 
+The goal of <i>TypeSafeQueryBuilder</i> is to allow writing queries using your hibernate configured entity classes rather than hand-coded HQL strings.
 
 For an overview of the available functionality, see [Functionality overview](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Functionality-overview). The rest of this page will be a basic tutorial to get started. Basic knowledge of HQL is required to understand the examples and functionality overview.
 
@@ -52,6 +50,8 @@ See also:
 - Selecting a second set of data to merge into the result
 - Selecting a collection into the dto
 - Selecting a value of a different type with a transformer
+- Selecting values into embedded dtos
+- Selecting values from embedded entities
 
 ### Where clause
 To specificy the where clause of a query, start by using the <i>`query.where(property)`</i> method. Depending on the property type, a list of relevant methods to build the restriction will be available. For example: using a Date as property, it is possible to check if the date is not before some other date while this check would not be available when using a Number property.
