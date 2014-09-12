@@ -1,0 +1,1 @@
+Specifying a custom HQL alias
