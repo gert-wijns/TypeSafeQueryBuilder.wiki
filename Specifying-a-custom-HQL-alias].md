@@ -1,0 +1,1 @@
+https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Specifying-a-custom-HQL-alias
