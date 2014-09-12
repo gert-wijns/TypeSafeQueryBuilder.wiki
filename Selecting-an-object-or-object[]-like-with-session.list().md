@@ -1,0 +1,1 @@
+Selecting an object or object[] like with session.list()
