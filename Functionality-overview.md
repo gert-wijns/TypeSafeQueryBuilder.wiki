@@ -21,6 +21,7 @@ This page provides an overview of the available functionality in the <i>`TypeSaf
 - [Chaining restrictions](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Chaining-restrictions)
 - [Creating restriction groups](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Creating-restriction-groups)
 - [Holding on to a restriction to query twice with altered restriction](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Holding-on-to-a-restriction-to-query-twice-with-altered-restriction)
+- [Using restriction predicates to reduce code clutter](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restriction-predicates)
 
 ##### Join related
 - [Details about JoinType.Default (implicit joinType resolution)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-JoinType.Default-%28implicit-joinType-resolution%29)
