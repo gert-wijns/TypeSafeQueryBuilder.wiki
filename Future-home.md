@@ -83,8 +83,7 @@ Person child = childRelation.getChild();
 => "from Person hobj1 join hobj1.childRelations hobj2 join hobj2.child hobj3"
 ````
 See also:
-- [Details about JoinType.Default (implicit joinType resolution)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-JoinType.Default-%28implicit-joinType-resolution%29)
-- [Details about left joining](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-left-joining)
+- [TypeSafeQueryBuilder JoinTypes](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/TypeSafeQueryBuilder-JoinTypes)
 - [HQL joining with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/HQL-joining-with)
 
 ### Order By clause
