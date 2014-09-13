@@ -26,8 +26,7 @@ This page provides an overview of the available functionality in the <i>`TypeSaf
 - [Using restriction predicates to reduce code clutter](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restriction-predicates)
 
 ##### Join related
-- [Details about JoinType.Default (implicit joinType resolution)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-JoinType.Default-%28implicit-joinType-resolution%29)
-- [Details about left joining](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Details-about-left-joining)
+- [TypeSafeQueryBuilder JoinTypes](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/TypeSafeQueryBuilder-JoinTypes)
 - [HQL joining with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/HQL-joining-with)
 
 ##### Order by related
