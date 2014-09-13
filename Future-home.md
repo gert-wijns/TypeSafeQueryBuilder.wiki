@@ -111,3 +111,21 @@ query.groupBy(person.getAge());
 
 See also:
 - [Using the result of a group by to select](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Using-the-result-of-a-group-by-to-select)
+
+### Having clause
+Having restrictions can be add by using <i>`query.having(...)`</i>.
+
+```java
+Building building = query.from(Building.class);
+query.select(building.getConstructionDate());
+query.groupBy(building.getConstructionDate());
+
+Date dateArg = new Date();
+query.having(building.getConstructionDate()).after(dateArg);
+
+=> "select hobj1.constructionDate 
+    from Building hobj1 
+    group by hobj1.constructionDate 
+    having hobj1.constructionDate > :np1"
+params [np1=dateArg]
+```
