@@ -1,0 +1,1 @@
+Adding custom HQL to the query
