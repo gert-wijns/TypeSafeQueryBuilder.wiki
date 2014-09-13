@@ -5,6 +5,7 @@ This page provides an overview of the available functionality in the <i>`TypeSaf
 - [TypeSafeValues](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/TypeSafeValues)
 - [Hql functions (avg/min/max/etc)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Hql-functions)
 - [Building an arithmetic value expression](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Building-an-arithmetic-value-expression)
+- [Adding custom HQL to the query](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Adding-custom-HQL-to-the-query)
 
 ##### From related
 - [Defining multiple from clauses in a single query](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Defining-multiple-from-clauses-in-a-single-query)
