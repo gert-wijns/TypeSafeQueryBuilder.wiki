@@ -2,6 +2,18 @@ The goal of <i>`TypeSafeQueryBuilder`</i> is to allow writing queries using your
 
 For an overview of the available functionality, see [Functionality overview](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Functionality-overview). The rest of this page will be a basic tutorial to get started. Basic knowledge of HQL is required to understand the examples and functionality overview.
 
+The tutorial includes:
+- [Setup](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#setup)
+- [From clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#from-clause)
+- [Select clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#select-clause)
+- [Where clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#where-clause)
+- [Join clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#join-clause)
+- [Order By clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#order-by-clause)
+- [Group By clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#group-by-clause)
+- [Having clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#having-clause)
+
+*****
+
 #### Setup
 To obtain a query, create a <i>TypeSafeQueryDao</i> with the hibernate sessionFactory and call the <i>`createQuery()`</i> method on it. 
 
@@ -17,6 +29,7 @@ To list the query results, call the <i>`doQuery(TypeSafeRootQuery query)`</i> me
 List<InterestingData> results = dao.doQuery(query);
 ```
 
+*****
 #### From clause
 To query <i>from</i> an entity, use the <i>`query.from(Class<?> entityClass)`</i> method. This will return a proxy of the entityClass to continue building the query.
 
@@ -30,6 +43,7 @@ See also:
 - [Defining multiple from clauses in a single query](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Defining-multiple-from-clauses-in-a-single-query)
 - [Specifying a custom HQL alias](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Specifying-a-custom-HQL-alias)
 
+*****
 #### Select clause
 There is a wide range of select options for various cases. This example will deal with selecting a subset of entity properties into a dto.
 
@@ -52,6 +66,7 @@ See also:
 - [Selecting values from embedded entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-values-from-embedded-entities)
 - [Selecting arbitrary TypeSafeValues](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-TypeSafeValues)
 
+*****
 #### Where clause
 To specificy the where clause of a query, start by using the <i>`query.where(property)`</i> method. Depending on the property type, a list of relevant methods to build the restriction will be available. For example: using a Date as property, it is possible to check if the date is not before some other date while this check would not be available when using a Number property.
 
@@ -69,6 +84,7 @@ See also:
 - [Holding on to a restriction to query twice with altered restriction](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Holding-on-to-a-restriction-to-query-twice-with-altered-restriction)
 - [Using restriction predicates to reduce code clutter](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Restriction-predicates)
 
+*****
 #### Join clause
 Entities can be joined by using the <i>`query.join(...)`</i> methods.
 Additionally, entities may also be joined implicitely by using the getter method of an entity proxy.
@@ -86,6 +102,7 @@ See also:
 - [TypeSafeQueryBuilder JoinTypes](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/TypeSafeQueryBuilder-JoinTypes)
 - [HQL joining with](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/HQL-joining-with)
 
+*****
 #### Order By clause
 Sorting values can be done by using the <i>`query.orderBy()`</i> method and subsequently calling the <i>`desc(...)`</i> or <i>`asc(...)`</i> methods. These methods can be chained to sort by multiple values.
 
@@ -98,6 +115,7 @@ query.orderBy().desc(person.getName()).
 See also:
 - [Ordering by a selection result dto field (functional sorting)](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Ordering-by-a-selection-result-dto-field-%28functional-sorting%29)
 
+*****
 #### Group By clause
 Grouping values can be done by using the <i>`query.groupBy(...)`<i> method.
 
@@ -112,6 +130,7 @@ query.groupBy(person.getAge());
 See also:
 - [Using the result of a group by to select](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Using-the-result-of-a-group-by-to-select)
 
+*****
 #### Having clause
 Having restrictions can be add by using <i>`query.having(...)`</i>.
 
