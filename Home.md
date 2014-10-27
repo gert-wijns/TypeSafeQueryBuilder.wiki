@@ -15,6 +15,16 @@ The tutorial includes:
 *****
 
 #### Setup
+
+Add library using maven:
+```xml
+<dependency>
+    <groupId>com.github.gert-wijns</groupId>
+    <artifactId>TypeSafeQueryBuilder</artifactId>
+    <version>1.15.0</version>
+</dependency>
+```
+
 To obtain a query, create a <i>TypeSafeQueryDao</i> with the hibernate sessionFactory and call the <i>`createQuery()`</i> method on it. 
 
 ```java
