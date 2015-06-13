@@ -36,7 +36,7 @@ To list the query results, call the <i>`doQuery(TypeSafeRootQuery query)`</i> me
 
 ```java
 // build useful query and then use doQuery to list the results:
-List<InterestingData> results = dao.doQuery(query);
+List<InterestingData> results = dao.doQueryResults(query);
 ```
 
 *****
