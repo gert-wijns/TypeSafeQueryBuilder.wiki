@@ -12,6 +12,8 @@ The tutorial includes:
 - [Group By clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#group-by-clause)
 - [Having clause](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki#having-clause)
 
+Consult the [version history page](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Verison-history) to view the list of changes included in a given release.
+
 *****
 
 #### Setup
