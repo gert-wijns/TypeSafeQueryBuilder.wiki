@@ -77,6 +77,7 @@ See also:
 - [Selecting values into embedded dtos](Selecting values into embedded dtos)
 - [Selecting values from embedded entities](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-values-from-embedded-entities)
 - [Selecting arbitrary TypeSafeValues](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-TypeSafeValues)
+- [Selecting values into a Map](https://github.com/gert-wijns/TypeSafeQueryBuilder/wiki/Selecting-values-into-a-Map)
 
 *****
 #### Where clause
