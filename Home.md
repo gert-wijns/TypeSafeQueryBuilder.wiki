@@ -155,7 +155,7 @@ See also:
 
 *****
 #### Having clause
-Having restrictions can be add by using <i>`query.having(...)`</i>.
+Having restrictions can be addad by using <i>`query.having(...)`</i>.
 
 ```java
 Building building = query.from(Building.class);
